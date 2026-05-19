@@ -1,6 +1,6 @@
 # Hi, I'm kidnextdoor 👋
 
-I am a **Data Scientist and AI Engineer** focused on building intelligent systems that solve real-world problems — from raw data to deployed models.
+I am a **Data Scientist and AI Engineer** focused on building intelligent systems that solve real-world problems from raw data to deployed models.
 
 ---
 
