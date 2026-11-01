@@ -1,4 +1,4 @@
-# Hi, I'm kidnextdoor 👋
+# Hi, I'm Cookey Sodienye 👋
 
 I am a **Data Scientist and AI Engineer** focused on building intelligent systems that solve real-world problems from raw data to deployed models.
 
